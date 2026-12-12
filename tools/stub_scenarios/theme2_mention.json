@@ -1,0 +1,53 @@
+{
+  "_comment": "theme2 言及スケジューリング確認用: 命名指示（今回の発話だけの指示）がプロンプトに含まれる場合だけテーマ語入りの応答を返し、それ以外はテーマ語を含まない応答を返す。指示の有無で言及が切り替わることで、スケジューリングの閉ループ（scheduled→fulfilled）を実地で確認する",
+  "models": [
+    "Character1-persona-q4-v3tag",
+    "Character2-persona-q4-v3tag",
+    "llama3.1:8b"
+  ],
+  "default": {
+    "text": "[emo:happy][mot:nod]ふーん、なるほどね。最近は朝晩が冷え込むようになってきたよね。"
+  },
+  "rules": [
+    {
+      "match": {
+        "contains": "今回の発話だけの指示"
+      },
+      "behavior": {
+        "text": "[emo:happy][mot:wave]ブラックフライデーが近づいてきたね！今年は家電のセールがすごいらしいよ。みんなは狙っているものある？"
+      }
+    }
+  ],
+  "sequence": [
+    {
+      "text": "[emo:happy][mot:wave]今日はのんびりした一日になりそうだね。温かいお茶でも飲みたい気分だよ。"
+    },
+    {
+      "text": "[emo:think][mot:nod]そういえば、最近読んだ本の話なんだけど、続きが気になって仕方ないんだ。"
+    },
+    {
+      "text": "[emo:happy][mot:wave]窓の外を見たら、雲ひとつない青空だったよ。お散歩に行きたいなあ。"
+    },
+    {
+      "text": "[emo:surprised][mot:nod]あ、そうだ。冷蔵庫にプリンが残ってたんだった。あとで食べようっと。"
+    },
+    {
+      "text": "[emo:happy][mot:wave]最近のお気に入りの曲、エンドレスで聴いちゃってるんだよね。"
+    },
+    {
+      "text": "[emo:think][mot:nod]明日の予定、どうしようかな。やることリストを作らないとね。"
+    },
+    {
+      "text": "[emo:happy][mot:nod]部屋の模様替えをしたくなってきたな。家具の配置を変えるだけでも新鮮だよね。"
+    },
+    {
+      "text": "[emo:happy][mot:wave]近所の公園の紅葉、そろそろ見頃かもしれないね。"
+    },
+    {
+      "text": "[emo:surprised][mot:wave]そういえば昨日、虹を見たんだ！すごく綺麗だったよ。"
+    },
+    {
+      "text": "[emo:happy][mot:nod]たまには早起きして、朝の散歩をするのもいいかもしれないね。"
+    }
+  ]
+}

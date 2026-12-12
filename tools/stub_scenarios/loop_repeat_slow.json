@@ -1,0 +1,16 @@
+{
+  "_comment": "loopfix再較正 故障注入 v3: 実インシデントの時間構造 (長い生成サイクル) を再現するため、各生成に約32秒かける低速スタブ。同一挨拶文を返し続ける",
+  "models": [
+    "Character1-persona-q4-v3tag",
+    "Character2-persona-q4-v3tag",
+    "prism-ml/bonsai-27b",
+    "llama3.1:8b"
+  ],
+  "default": {
+    "text": "[emo:happy][mot:wave]やっほー、ボクCharacter1！今日も元気にいくよ！",
+    "eval_count": 48,
+    "delay_sec": 25,
+    "chunk_chars": 3,
+    "chunk_delay_ms": 700
+  }
+}

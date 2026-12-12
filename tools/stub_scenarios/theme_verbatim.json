@@ -1,0 +1,19 @@
+{
+  "_comment": "smallfix (c) の実地確認用: 2番目の応答は『1文目=テーマ語入り、2文目=直前発話の verbatim 再演』で、分割配信の反復ブロックに触れる形",
+  "models": [
+    "Character1-persona-q4-v3tag",
+    "Character2-persona-q4-v3tag",
+    "llama3.1:8b"
+  ],
+  "default": {
+    "text": "[emo:happy][mot:nod]ふーん、なるほどね。それでそれで？"
+  },
+  "sequence": [
+    {
+      "text": "[emo:happy][mot:wave]今日はいい天気だね。お散歩日和だよ。"
+    },
+    {
+      "text": "[emo:happy][mot:wave]ブラックフライデーのセール情報がたっぷり見つかったよ！今日はいい天気だね。"
+    }
+  ]
+}

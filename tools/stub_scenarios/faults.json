@@ -1,0 +1,47 @@
+{
+  "_comment": "異常系の見本（第3段の故障注入スイートで使う）。sequence は chat のたびに消費される",
+  "models": [
+    "Character1-persona-q4-v3tag",
+    "Character2-persona-q4-v3tag",
+    "llama3.1:8b"
+  ],
+  "default": {
+    "text": "[emo:happy][mot:wave]通常応答に戻ったよ。ちゃんと喋れているかな。"
+  },
+  "sequence": [
+    {
+      "text": "[emo:neutral]ストール注入の前の通常応答だよ。このあと止まるよ。",
+      "_note": "通常"
+    },
+    {
+      "text": "[emo:neutral]この応答は途中で止まります。後半は届きません。",
+      "stall_after_chunks": 5,
+      "stall_sec": 75,
+      "after_stall": "complete",
+      "_note": "中途ストール75秒（読み取り60秒タイムアウトを踏ませる）"
+    },
+    {
+      "text": "[emo:happy]フォールバック先で喋る想定の応答だよ。",
+      "_note": "通常（フォールバック確認用）"
+    },
+    {
+      "http_error": 500,
+      "_note": "HTTP 500"
+    },
+    {
+      "drop": "immediate",
+      "_note": "即切断"
+    },
+    {
+      "text": "[emo:neutral]途中で切断される応答です。",
+      "stall_after_chunks": 3,
+      "stall_sec": 0.2,
+      "after_stall": "drop",
+      "_note": "中途切断"
+    },
+    {
+      "empty": true,
+      "_note": "空応答"
+    }
+  ]
+}

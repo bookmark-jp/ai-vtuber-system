@@ -1,0 +1,168 @@
+{
+ "models": [
+  "Character1-persona-q4-v3tag",
+  "Character2-persona-q4-v3tag",
+  "prism-ml/bonsai-27b",
+  "llama3.1:8b"
+ ],
+ "default": {
+  "text": "[emo:happy][mot:wave]来てくれてありがとう！ゆっくりしていってね。",
+  "eval_count": 48
+ },
+ "sequence": [
+  {
+   "text": "[emo:happy][mot:wave]今日は大谷翔平の活躍の話をしようかな。最近すごく気になってるんだよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:nod]そういえば盆栽の手入れのこと、みんなはどう思う？ボクは結構こだわりがあるんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:nod]近所の猫って奥が深いよね。調べてみると面白いことがいっぱいあるよ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:surprised][mot:wave]あ、新しいお茶の銘柄といえば思い出した！この前すごくいいことがあったんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:wave]ねえねえ、星空の写真の季節だね。わくわくしてきちゃうなあ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:relaxed][mot:nod]のんびり手作りパンのレシピを楽しむ時間って大事だと思うんだ。ほっとするよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:tilt]川沿いの散歩道について考えてたんだけど、まだ答えが出なくてね。奥が深いなあ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:jump]やった、今日は懐かしいアニメの歌の日だ！張り切っていくよ、みんなついてきてね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:shy][mot:nod]ちょっと恥ずかしいんだけど、駅前の花屋さんが実は大好きなんだ。内緒だよ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:wave]みんなのおかげで雨の日の読書の新しい楽しみ方を知れたよ。ありがとうね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:wave]今日は自転車の整備の話をしようかな。最近すごく気になってるんだよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:nod]そういえば季節の果物のこと、みんなはどう思う？ボクは結構こだわりがあるんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:nod]小さな庭の野菜って奥が深いよね。調べてみると面白いことがいっぱいあるよ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:surprised][mot:wave]あ、昔の映画といえば思い出した！この前すごくいいことがあったんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:wave]ねえねえ、温泉旅行の計画の季節だね。わくわくしてきちゃうなあ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:relaxed][mot:nod]のんびり手紙を書く習慣を楽しむ時間って大事だと思うんだ。ほっとするよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:tilt]朝のラジオ体操について考えてたんだけど、まだ答えが出なくてね。奥が深いなあ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:jump]やった、今日は雲の形の観察の日だ！張り切っていくよ、みんなついてきてね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:shy][mot:nod]ちょっと恥ずかしいんだけど、中古レコード探しが実は大好きなんだ。内緒だよ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:wave]みんなのおかげで編み物の新作の新しい楽しみ方を知れたよ。ありがとうね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:wave]今日は地元の祭りの準備の話をしようかな。最近すごく気になってるんだよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:nod]そういえば図書館の新刊のこと、みんなはどう思う？ボクは結構こだわりがあるんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:nod]夕焼けの写真って奥が深いよね。調べてみると面白いことがいっぱいあるよ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:surprised][mot:wave]あ、折り紙の新技法といえば思い出した！この前すごくいいことがあったんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:wave]ねえねえ、大谷翔平の活躍の季節だね。わくわくしてきちゃうなあ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:relaxed][mot:nod]のんびり盆栽の手入れを楽しむ時間って大事だと思うんだ。ほっとするよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:tilt]近所の猫について考えてたんだけど、まだ答えが出なくてね。奥が深いなあ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:jump]やった、今日は新しいお茶の銘柄の日だ！張り切っていくよ、みんなついてきてね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:shy][mot:nod]ちょっと恥ずかしいんだけど、星空の写真が実は大好きなんだ。内緒だよ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:wave]みんなのおかげで手作りパンのレシピの新しい楽しみ方を知れたよ。ありがとうね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:wave]今日は川沿いの散歩道の話をしようかな。最近すごく気になってるんだよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:nod]そういえば懐かしいアニメの歌のこと、みんなはどう思う？ボクは結構こだわりがあるんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:nod]駅前の花屋さんって奥が深いよね。調べてみると面白いことがいっぱいあるよ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:surprised][mot:wave]あ、雨の日の読書といえば思い出した！この前すごくいいことがあったんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:wave]ねえねえ、自転車の整備の季節だね。わくわくしてきちゃうなあ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:relaxed][mot:nod]のんびり季節の果物を楽しむ時間って大事だと思うんだ。ほっとするよね。",
+   "eval_count": 48
+  }
+ ],
+ "rules": [
+  {
+   "match": {
+    "contains": "長期記憶に追記すべき新しい事実を抽出"
+   },
+   "behavior": {
+    "text": "{\"new_memories\": []}"
+   }
+  }
+ ]
+}

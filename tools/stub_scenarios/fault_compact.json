@@ -1,0 +1,19 @@
+{
+  "_comment": "故障注入 (b) 圧縮用: 記憶整理の抽出プロンプトには parse 可能な JSON（新情報なし）を返し、整理を『成功（新情報なし）』として相乗り先（ダイジェスト＋圧縮）を発動させる。通常発話・ダイジェスト・要約には default の文章が使われる（要約は整形後20字以上が必要）",
+  "models": [
+    "Character1-persona-q4-v3tag",
+    "Character2-persona-q4-v3tag",
+    "prism-ml/bonsai-27b",
+    "llama3.1:8b"
+  ],
+  "default": {
+    "text": "[emo:happy][mot:wave]今日ものんびり配信していこうね。みんなのコメント待ってるよ。",
+    "eval_count": 48
+  },
+  "rules": [
+    {
+      "match": {"contains": "長期記憶に追記すべき新しい事実を抽出"},
+      "behavior": {"text": "{\"new_memories\": []}"}
+    }
+  ]
+}

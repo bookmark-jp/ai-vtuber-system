@@ -1,0 +1,664 @@
+{
+ "models": [
+  "Character1-persona-q4-v3tag",
+  "Character2-persona-q4-v3tag",
+  "prism-ml/bonsai-27b",
+  "llama3.1:8b"
+ ],
+ "default": {
+  "text": "[emo:happy][mot:wave]まだまだ話したいことがあるよ。次の話題も楽しみにしててね。",
+  "eval_count": 48
+ },
+ "sequence": [
+  {
+   "text": "[emo:happy][mot:wave]写真の古いフィルムカメラ、みんなはどう思う？ボクは結構好きだな。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:think]手紙の切手のデザイン、みんなはどう思う？ボクは結構好きだな。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:nod]大谷翔平の二刀流のすごさ、最近ボクの中で再評価されてるんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:nod]お茶の急須の湯加減って、その日の気分で見え方が変わる気がするんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:nod]近所の猫のしっぽのサインって、その日の気分で見え方が変わる気がするんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:wave]料理の味噌汁の具の組み合わせって、その日の気分で見え方が変わる気がするんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:surprised][mot:wave]鉄道旅行の窓側の景色、奥深さに触れるたびにワクワクしちゃう。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:wave]庭の花のチューリップの球根、最近ボクの中で再評価されてるんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:nod]写真の影の表情、奥深さに触れるたびにワクワクしちゃう。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:surprised][mot:wave]近所の猫の昼寝スポットには、細部へのこだわりを感じるよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:surprised][mot:wave]音楽のピアノの朝練、みんなはどう思う？ボクは結構好きだな。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:think]盆栽の小さな芽の成長、奥深さに触れるたびにワクワクしちゃう。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:nod]料理の揚げ物の温度管理、みんなはどう思う？ボクは結構好きだな。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:surprised][mot:wave]料理の土鍋ごはんの炊き方って、知れば知るほど味わいが増すよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:surprised][mot:wave]文房具のインク瓶のコレクションって、その日の気分で見え方が変わる気がするんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:nod]大谷翔平の打率の上昇、奥深さに触れるたびにワクワクしちゃう。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:think]音楽のレコードの温かい音って、その日の気分で見え方が変わる気がするんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:nod]読書の就寝前の短編、今日もふと思い出しちゃったんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:surprised][mot:wave]文房具の机の上の配置、今日もふと思い出しちゃったんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:nod]写真の印刷して飾る楽しみには何度も心を動かされてるんだよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:nod]写真のレンズの拭き方、最近ボクの中で再評価されてるんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:nod]盆栽の松の剪定、最近ボクの中で再評価されてるんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:think]文房具の万年筆の軸の色って、知れば知るほど味わいが増すよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:wave]山歩きの標高差の配分、調べてみると面白い発見がたくさんあるよ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:nod]写真の構図の三分割には、細部へのこだわりを感じるよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:nod]山歩きのストックの使い方って、改めて考えると奥が深いよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:nod]自転車の風の強い日の工夫には、細部へのこだわりを感じるよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:nod]手紙の便箋の選び方、調べてみると面白い発見がたくさんあるよ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:wave]お茶の茶葉の保存方法には、細部へのこだわりを感じるよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:nod]山歩きの沢の音って、その日の気分で見え方が変わる気がするんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:nod]文房具のペンケースの中身には、細部へのこだわりを感じるよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:wave]お茶の茶菓子との相性、奥深さに触れるたびにワクワクしちゃう。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:surprised][mot:wave]読書の詩集の一節には何度も心を動かされてるんだよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:nod]読書のミステリーの伏線って、知れば知るほど味わいが増すよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:wave]星空の惑星の並び、最近ボクの中で再評価されてるんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:nod]音楽の楽器の手入れって、知れば知るほど味わいが増すよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:wave]庭の花の種まきの時期には何度も心を動かされてるんだよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:think]鉄道旅行の切符の集め方には何度も心を動かされてるんだよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:nod]庭の花のハーブの収穫には、細部へのこだわりを感じるよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:nod]お茶の新茶の香り、調べてみると面白い発見がたくさんあるよ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:surprised][mot:wave]鉄道旅行の温泉駅での途中下車には、細部へのこだわりを感じるよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:think]近所の猫の帰り道の見送り、最近ボクの中で再評価されてるんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:nod]鉄道旅行のローカル線の駅舎、今日もふと思い出しちゃったんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:nod]パン作りの発酵の見極めには何度も心を動かされてるんだよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:think]料理のスパイスの使い分け、奥深さに触れるたびにワクワクしちゃう。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:nod]近所の猫の警戒心の解け方って、改めて考えると奥が深いよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:nod]大谷翔平のドジャースでの活躍には、細部へのこだわりを感じるよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:nod]読書のブックカバーの質感、調べてみると面白い発見がたくさんあるよ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:nod]山歩きの雲海の条件、今日もふと思い出しちゃったんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:think]お茶のほうじ茶の香ばしさ、みんなはどう思う？ボクは結構好きだな。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:nod]自転車のパンク修理キット、最近ボクの中で再評価されてるんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:wave]読書の電子書籍の便利さ、奥深さに触れるたびにワクワクしちゃう。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:nod]星空の写真撮影の設定には、細部へのこだわりを感じるよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:nod]星空の天の川の見える場所、奥深さに触れるたびにワクワクしちゃう。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:nod]庭の花の剪定ばさみの手入れ、奥深さに触れるたびにワクワクしちゃう。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:nod]山歩きの山頂でのおにぎり、みんなはどう思う？ボクは結構好きだな。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:nod]文房具の定規の目盛り、最近ボクの中で再評価されてるんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:surprised][mot:wave]庭の花の紫陽花の色の変化って、改めて考えると奥が深いよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:think]大谷翔平の子どもへの優しい対応って、知れば知るほど味わいが増すよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:think]庭の花の蜂の訪れって、その日の気分で見え方が変わる気がするんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:surprised][mot:wave]音楽の鼻歌のレパートリーって、改めて考えると奥が深いよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:wave]料理の盛り付けの色合い、今日もふと思い出しちゃったんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:think]お茶の湯呑みの持ち方って、改めて考えると奥が深いよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:nod]パン作りのイーストの量、みんなはどう思う？ボクは結構好きだな。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:think]星空の星座アプリの活用、今日もふと思い出しちゃったんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:think]読書の翻訳小説の言葉選び、みんなはどう思う？ボクは結構好きだな。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:wave]文房具のノートの紙質、みんなはどう思う？ボクは結構好きだな。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:surprised][mot:wave]お茶の冷茶の作り置きには何度も心を動かされてるんだよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:nod]鉄道旅行の終点駅の散策、みんなはどう思う？ボクは結構好きだな。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:surprised][mot:wave]手紙の季節の挨拶文には何度も心を動かされてるんだよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:wave]読書の再読で気づく描写には、細部へのこだわりを感じるよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:nod]手紙の返事の間合い、今日もふと思い出しちゃったんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:wave]手紙の文箱の整理には、細部へのこだわりを感じるよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:nod]音楽の弦楽四重奏の魅力には、細部へのこだわりを感じるよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:wave]山歩きの高山植物の観察って、知れば知るほど味わいが増すよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:wave]鉄道旅行の駅弁の選び方って、知れば知るほど味わいが増すよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:nod]近所の猫の日向ぼっこの姿、今日もふと思い出しちゃったんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:nod]読書のエッセイの余韻って、その日の気分で見え方が変わる気がするんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:surprised][mot:wave]写真の連写のタイミングって、その日の気分で見え方が変わる気がするんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:surprised][mot:wave]盆栽の鉢の選び方、調べてみると面白い発見がたくさんあるよ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:think]山歩きの下り坂の膝への配慮には何度も心を動かされてるんだよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:nod]自転車のチェーンの手入れ、奥深さに触れるたびにワクワクしちゃう。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:surprised][mot:wave]写真のアルバムの整理、今日もふと思い出しちゃったんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:surprised][mot:wave]大谷翔平のインタビューの受け答えって、その日の気分で見え方が変わる気がするんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:nod]文房具の替芯の書き味には何度も心を動かされてるんだよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:wave]盆栽の苔の張り替えって、その日の気分で見え方が変わる気がするんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:surprised][mot:wave]庭の花の雨上がりの香り、みんなはどう思う？ボクは結構好きだな。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:nod]星空のプラネタリウムの新作、調べてみると面白い発見がたくさんあるよ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:wave]自転車のサドルの高さ調整って、改めて考えると奥が深いよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:wave]鉄道旅行の新型車両の座席、調べてみると面白い発見がたくさんあるよ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:wave]近所の猫の耳の動き、調べてみると面白い発見がたくさんあるよ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:think]自転車の朝の川沿いコースって、知れば知るほど味わいが増すよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:surprised][mot:wave]大谷翔平の次の登板、今日もふと思い出しちゃったんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:think]料理の包丁の研ぎ方には、細部へのこだわりを感じるよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:wave]自転車のタイヤの空気圧、みんなはどう思う？ボクは結構好きだな。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:nod]手紙の万年筆のインクって、その日の気分で見え方が変わる気がするんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:surprised][mot:wave]パン作りのこね方のコツって、知れば知るほど味わいが増すよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:surprised][mot:wave]近所の猫の毛づくろいの丁寧さ、奥深さに触れるたびにワクワクしちゃう。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:nod]盆栽の日当たりの管理には何度も心を動かされてるんだよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:nod]近所の猫の雨の日の過ごし方、みんなはどう思う？ボクは結構好きだな。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:think]近所の猫のお気に入りの塀の上には何度も心を動かされてるんだよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:think]星空の夏の大三角って、その日の気分で見え方が変わる気がするんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:wave]近所の猫の鳴き声のバリエーションって、知れば知るほど味わいが増すよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:surprised][mot:wave]自転車のライトの明るさ、今日もふと思い出しちゃったんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:surprised][mot:wave]読書の図書館の新刊棚、最近ボクの中で再評価されてるんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:wave]手紙の封筒の宛名書き、奥深さに触れるたびにワクワクしちゃう。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:nod]鉄道旅行の山間部のトンネルって、その日の気分で見え方が変わる気がするんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:nod]庭の花の寄せ植えのバランス、調べてみると面白い発見がたくさんあるよ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:nod]料理の出汁の引き方、最近ボクの中で再評価されてるんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:think]パン作りの焼きたての香り、奥深さに触れるたびにワクワクしちゃう。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:nod]自転車の坂道のギア選びには何度も心を動かされてるんだよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:wave]写真の朝の光の使い方って、改めて考えると奥が深いよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:surprised][mot:wave]自転車の荷物の積み方って、その日の気分で見え方が変わる気がするんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:nod]庭の花の花壇の土づくりって、知れば知るほど味わいが増すよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:think]山歩きの日帰りの荷物選び、最近ボクの中で再評価されてるんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:nod]音楽の懐かしい童謡、調べてみると面白い発見がたくさんあるよ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:surprised][mot:wave]山歩きの登山口の空気には、細部へのこだわりを感じるよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:nod]手紙のポストカードの旅先って、知れば知るほど味わいが増すよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:wave]大谷翔平の睡眠管理の徹底ぶり、みんなはどう思う？ボクは結構好きだな。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:surprised][mot:wave]お茶の二煎目の楽しみ、最近ボクの中で再評価されてるんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:think]大谷翔平の盗塁の判断、調べてみると面白い発見がたくさんあるよ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:wave]星空の月の満ち欠けには何度も心を動かされてるんだよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:think]手紙の押し花を添える心遣いって、改めて考えると奥が深いよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:surprised][mot:wave]盆栽の展示会の作品って、知れば知るほど味わいが増すよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:nod]鉄道旅行の時刻表の読み方って、改めて考えると奥が深いよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:think]写真のモノクロの質感、調べてみると面白い発見がたくさんあるよ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:surprised][mot:wave]星空の冬の澄んだ空気って、改めて考えると奥が深いよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:wave]パン作りの冷凍保存の方法って、その日の気分で見え方が変わる気がするんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:surprised][mot:wave]パン作りのサンドイッチのアレンジ、調べてみると面白い発見がたくさんあるよ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:think]パン作りの全粒粉の風味には、細部へのこだわりを感じるよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:think]自転車のブレーキの効き具合、調べてみると面白い発見がたくさんあるよ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:think]読書の積読の崩し方って、改めて考えると奥が深いよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:wave]音楽の合唱のハーモニーには何度も心を動かされてるんだよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:nod]文房具の付箋の使い分け、奥深さに触れるたびにワクワクしちゃう。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:nod]パン作りのオーブンの予熱、最近ボクの中で再評価されてるんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:wave]音楽の音楽番組の特集、最近ボクの中で再評価されてるんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:wave]盆栽の土の配合、今日もふと思い出しちゃったんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:nod]パン作りの型の選び方って、改めて考えると奥が深いよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:think]庭の花のバラの新芽、今日もふと思い出しちゃったんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:surprised][mot:wave]手紙のペンの持ち方、最近ボクの中で再評価されてるんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:nod]大谷翔平のスプリットの切れ味には何度も心を動かされてるんだよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:think]鉄道旅行の車窓の写真、最近ボクの中で再評価されてるんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:nod]料理の作り置きの工夫には何度も心を動かされてるんだよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:nod]お茶の水出しのまろやかさ、今日もふと思い出しちゃったんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:nod]盆栽の針金かけのコツ、みんなはどう思う？ボクは結構好きだな。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:nod]音楽のジャズの即興演奏、奥深さに触れるたびにワクワクしちゃう。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:think]文房具の和紙の便箋、調べてみると面白い発見がたくさんあるよ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:nod]盆栽の冬越しの準備って、改めて考えると奥が深いよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:wave]パン作りのバターの折り込み、今日もふと思い出しちゃったんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:think]音楽のコンサートホールの響き、今日もふと思い出しちゃったんだ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:think]写真の望遠で圧縮する景色って、知れば知るほど味わいが増すよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:surprised][mot:wave]料理の旬の魚の見分け方、調べてみると面白い発見がたくさんあるよ。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:surprised][mot:wave]星空の流れ星の願い事、みんなはどう思う？ボクは結構好きだな。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:surprised][mot:wave]山歩きの地図読みの練習、奥深さに触れるたびにワクワクしちゃう。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:nod]料理の冷蔵庫の整理術って、改めて考えると奥が深いよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:wave]文房具のシーリングスタンプって、改めて考えると奥が深いよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:nod]お茶の産地ごとの味の違いって、知れば知るほど味わいが増すよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:think]盆栽の水やりの加減には、細部へのこだわりを感じるよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:happy][mot:wave]大谷翔平の昨日のホームランって、改めて考えると奥が深いよね。",
+   "eval_count": 48
+  },
+  {
+   "text": "[emo:think][mot:nod]星空の望遠鏡の調整って、知れば知るほど味わいが増すよね。",
+   "eval_count": 48
+  }
+ ],
+ "rules": [
+  {
+   "match": {
+    "contains": "長期記憶に追記すべき新しい事実を抽出"
+   },
+   "behavior": {
+    "text": "{\"new_memories\": []}"
+   }
+  }
+ ]
+}

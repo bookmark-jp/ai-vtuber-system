@@ -1,0 +1,13 @@
+{
+  "_comment": "故障注入 (a) 中途ストール用: 通常応答のみを返す。ストール自体はスイートが /__control の next 上書きで注入する（消費先を見て再注入できるようにするため、シナリオには異常を埋め込まない）。eval_count=48 はフェイルバックプローブ（実生成チェック: done かつ eval_count>=16）を満たすための申告値",
+  "models": [
+    "Character1-persona-q4-v3tag",
+    "Character2-persona-q4-v3tag",
+    "prism-ml/bonsai-27b",
+    "llama3.1:8b"
+  ],
+  "default": {
+    "text": "[emo:happy][mot:wave]スタブからの通常応答だよ。今日も元気に配信していこうね。",
+    "eval_count": 48
+  }
+}

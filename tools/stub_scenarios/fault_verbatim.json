@@ -1,0 +1,13 @@
+{
+  "_comment": "故障注入 (c) 部分放送用: 既定は先行発話 A（単文）。スイートが A の放送を確認してから /__control で default を B（1文目=テーマ語、2文目=A の verbatim）に差し替え、分割配信の累積反復ブロックを起こす",
+  "models": [
+    "Character1-persona-q4-v3tag",
+    "Character2-persona-q4-v3tag",
+    "prism-ml/bonsai-27b",
+    "llama3.1:8b"
+  ],
+  "default": {
+    "text": "[emo:happy][mot:wave]今日はいい天気でお散歩日和だよ。",
+    "eval_count": 48
+  }
+}
